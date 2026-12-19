@@ -124,6 +124,15 @@ With that said, I have some specific guidance for you in the cases below.
     `Based on <notebook>`, `Step 5`, `Fix 2`,
     `Originally computed in _helper() below`).
     Exceptions:
+    - In package manifests,
+      briefly explain a version pinned/capped below the latest release
+      when the cap is due to an exogenous non-solve-related consideration
+      (e.g. `pkg<1.0.0  # v1 no longer preserves display ordering`).
+      Still do not clutter the manifest
+      with comments explaining pins due to run-of-the-mill solve conflicts!
+      Nobody cares that A is pinned because B is pinned because C is pinned
+      because D is waiting on an upstream upgrade...
+      Everyone understands that's what solves are _for_.
     - Link to external context or details when a reader would benefit
       (e.g. A comment on hardcoded hyperparameters
       pointing to the notebook where they were tuned).
