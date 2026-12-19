@@ -178,6 +178,8 @@ With that said, I have some specific guidance for you in the cases below.
   over `override_value or default_value` resolution syntax.
   The latter can lead to nasty bugs when `override_value` is
   non-null but still falsy (e.g. `0` or `[]`).
+  - Note: We can switch to `??`, a native null-coalescing operator, soon!
+    See [PEP 824](https://peps.python.org/pep-0824/) due for Python 3.16.
 - Comma-separated values (list elements, function arguments, etc)
   either fit on one line
   or get exploded one-per-line with a trailing comma.
